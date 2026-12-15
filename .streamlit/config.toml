@@ -1,0 +1,58 @@
+# =============================================================================
+# Konfigurasi Streamlit ClusterLab
+# Tema diatur di sini lebih dulu (Brief v3, Bagian 5.3); CSS tambahan hanya
+# untuk hal yang tidak bisa diatur tema, dan disimpan di ui_common.inject_css().
+# =============================================================================
+
+[server]
+# Batas unggahan 10 MB sesuai batas file pada Rancangan 3.7.
+maxUploadSize = 10
+
+[browser]
+# Tidak mengirim statistik pemakaian ke Streamlit (aplikasi juga bisa berjalan offline).
+gatherUsageStats = false
+
+[client]
+# Sembunyikan menu pengembang agar tampilan bersih saat demo.
+toolbarMode = "minimal"
+
+# -----------------------------------------------------------------------------
+# Tema utama (light mode saja). Warna mengikuti Brief v3, Bagian 4.1.
+# -----------------------------------------------------------------------------
+[theme]
+base = "light"
+primaryColor = "#2864A5"              # tombol utama, tautan, status aktif
+backgroundColor = "#F3F6FA"           # latar area konten
+secondaryBackgroundColor = "#FFFFFF"  # latar input dan widget
+textColor = "#142D4E"                 # teks utama (navy)
+borderColor = "#E2E8F0"               # garis tepi kartu, tabel, input
+showWidgetBorder = true
+linkColor = "#2864A5"
+linkUnderline = false
+# Inter dimuat dari Google Fonts; bila offline, jatuh ke font sans-serif sistem.
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap, 'Segoe UI', system-ui, sans-serif"
+headingFontWeights = [600, 600, 600, 600, 600, 600]
+baseFontSize = 15
+baseRadius = "10px"
+buttonRadius = "8px"
+dataframeHeaderBackgroundColor = "#F8FAFC"
+dataframeBorderColor = "#E2E8F0"
+# Warna semantik (st.success / st.warning / st.error / st.info).
+greenColor = "#2F855A"
+orangeColor = "#B7791F"
+yellowColor = "#B7791F"
+redColor = "#C53030"
+blueColor = "#2864A5"
+# Palet kategorik bawaan grafik = warna metode (Brief v3, Bagian 4.2).
+chartCategoricalColors = ["#94A3B8", "#2864A5", "#D69E2E", "#475569", "#142D4E", "#975A16"]
+
+# -----------------------------------------------------------------------------
+# Sidebar navy (Brief v3, Bagian 5.2).
+# -----------------------------------------------------------------------------
+[theme.sidebar]
+backgroundColor = "#142D4E"
+secondaryBackgroundColor = "#1D3A60"
+textColor = "#E6EDF6"
+primaryColor = "#8FB8E8"
+borderColor = "#2A4A73"
+linkColor = "#BFD6F2"
